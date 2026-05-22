@@ -1,0 +1,650 @@
+{
+  "kpis": {
+    "total_revenue": 3681165.37,
+    "total_cost": 2831665.67,
+    "total_profit": 849499.7,
+    "profit_margin": 23.08,
+    "total_orders": 909,
+    "total_units": 7997,
+    "avg_order_value": 4049.69,
+    "top_product": "Couch",
+    "top_region": "SW"
+  },
+  "product": [
+    {
+      "Product": "Couch",
+      "revenue": 1746050.86,
+      "orders": 182,
+      "units": 1679,
+      "profit": 402934.82
+    },
+    {
+      "Product": "Showcase",
+      "revenue": 804471.52,
+      "orders": 205,
+      "units": 1815,
+      "profit": 185647.28
+    },
+    {
+      "Product": "Chair",
+      "revenue": 621858.7,
+      "orders": 165,
+      "units": 1403,
+      "profit": 143505.85
+    },
+    {
+      "Product": "Coffee Table",
+      "revenue": 354051.62,
+      "orders": 181,
+      "units": 1612,
+      "profit": 81704.22
+    },
+    {
+      "Product": "Dinner Table",
+      "revenue": 154732.66,
+      "orders": 176,
+      "units": 1488,
+      "profit": 35707.54
+    }
+  ],
+  "region": [
+    {
+      "Region": "SW",
+      "revenue": 1298227.2,
+      "orders": 291,
+      "units": 2593,
+      "profit": 299590.89
+    },
+    {
+      "Region": "NE",
+      "revenue": 1236388.99,
+      "orders": 310,
+      "units": 2807,
+      "profit": 285320.53
+    },
+    {
+      "Region": "NW",
+      "revenue": 595065.25,
+      "orders": 176,
+      "units": 1354,
+      "profit": 137322.75
+    },
+    {
+      "Region": "SE",
+      "revenue": 551483.93,
+      "orders": 132,
+      "units": 1243,
+      "profit": 127265.52
+    }
+  ],
+  "customer": [
+    {
+      "Customer": "Home Town",
+      "revenue": 1192759.1,
+      "orders": 193,
+      "units": 2516,
+      "profit": 275252.1
+    },
+    {
+      "Customer": "FurniChar",
+      "revenue": 651476.29,
+      "orders": 188,
+      "units": 1447,
+      "profit": 150340.68
+    },
+    {
+      "Customer": "Home Spaze",
+      "revenue": 622118.43,
+      "orders": 181,
+      "units": 1324,
+      "profit": 143565.79
+    },
+    {
+      "Customer": "PaperFry",
+      "revenue": 611071.36,
+      "orders": 175,
+      "units": 1363,
+      "profit": 141016.47
+    },
+    {
+      "Customer": "Rentical",
+      "revenue": 603740.19,
+      "orders": 172,
+      "units": 1347,
+      "profit": 139324.66
+    }
+  ],
+  "salesperson": [
+    {
+      "Salesperson": "Salesperson 12",
+      "revenue": 471167.53,
+      "orders": 119,
+      "units": 1068,
+      "profit": 108730.97
+    },
+    {
+      "Salesperson": "Salesperson 11",
+      "revenue": 447740.15,
+      "orders": 96,
+      "units": 846,
+      "profit": 103324.65
+    },
+    {
+      "Salesperson": "Salesperson 3",
+      "revenue": 327887.07,
+      "orders": 100,
+      "units": 778,
+      "profit": 75666.25
+    },
+    {
+      "Salesperson": "Salesperson 8",
+      "revenue": 317367.12,
+      "orders": 84,
+      "units": 745,
+      "profit": 73238.56
+    },
+    {
+      "Salesperson": "Salesperson 4",
+      "revenue": 314187.97,
+      "orders": 78,
+      "units": 599,
+      "profit": 72504.91
+    },
+    {
+      "Salesperson": "Salesperson 10",
+      "revenue": 288872.87,
+      "orders": 73,
+      "units": 658,
+      "profit": 66662.97
+    },
+    {
+      "Salesperson": "Salesperson 1",
+      "revenue": 271971.39,
+      "orders": 71,
+      "units": 608,
+      "profit": 62762.63
+    },
+    {
+      "Salesperson": "Salesperson 7",
+      "revenue": 270022.22,
+      "orders": 52,
+      "units": 516,
+      "profit": 62312.82
+    },
+    {
+      "Salesperson": "Salesperson 5",
+      "revenue": 266276.87,
+      "orders": 65,
+      "units": 632,
+      "profit": 61448.51
+    },
+    {
+      "Salesperson": "Salesperson 2",
+      "revenue": 262611.06,
+      "orders": 59,
+      "units": 585,
+      "profit": 60602.55
+    },
+    {
+      "Salesperson": "Salesperson 6",
+      "revenue": 237049.38,
+      "orders": 55,
+      "units": 524,
+      "profit": 54703.7
+    },
+    {
+      "Salesperson": "Salesperson 9",
+      "revenue": 206011.75,
+      "orders": 57,
+      "units": 438,
+      "profit": 47541.17
+    }
+  ],
+  "yearly": [
+    {
+      "Year": 2016,
+      "revenue": 934676.48,
+      "cost": 718981.91,
+      "profit": 215694.57,
+      "units": 2017
+    },
+    {
+      "Year": 2017,
+      "revenue": 1919173.79,
+      "cost": 1476287.53,
+      "profit": 442886.26,
+      "units": 4183
+    },
+    {
+      "Year": 2018,
+      "revenue": 827315.1,
+      "cost": 636396.23,
+      "profit": 190918.87,
+      "units": 1797
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2017-07",
+      "revenue": 200618.26,
+      "profit": 46296.52
+    },
+    {
+      "month": "2017-08",
+      "revenue": 110786.51,
+      "profit": 25566.12
+    },
+    {
+      "month": "2017-09",
+      "revenue": 119768.56,
+      "profit": 27638.9
+    },
+    {
+      "month": "2017-10",
+      "revenue": 158180.1,
+      "profit": 36503.1
+    },
+    {
+      "month": "2017-11",
+      "revenue": 190648.46,
+      "profit": 43995.8
+    },
+    {
+      "month": "2017-12",
+      "revenue": 160834.65,
+      "profit": 37115.69
+    },
+    {
+      "month": "2018-01",
+      "revenue": 107575.49,
+      "profit": 24825.11
+    },
+    {
+      "month": "2018-02",
+      "revenue": 118488.24,
+      "profit": 27343.44
+    },
+    {
+      "month": "2018-03",
+      "revenue": 176531.62,
+      "profit": 40738.06
+    },
+    {
+      "month": "2018-04",
+      "revenue": 133188.06,
+      "profit": 30735.7
+    },
+    {
+      "month": "2018-05",
+      "revenue": 188832.64,
+      "profit": 43576.76
+    },
+    {
+      "month": "2018-06",
+      "revenue": 102699.05,
+      "profit": 23699.78
+    }
+  ],
+  "top_orders": [
+    {
+      "Salesperson": "Salesperson 7",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Town",
+      "Date": "2017-06-13",
+      "No_Items": 20,
+      "Total_Cost": 15999.0,
+      "revenue": 20798.7,
+      "Profit": 4799.7,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 10",
+      "Product": "Couch",
+      "Region": "SE",
+      "Customer": "Home Town",
+      "Date": "2017-11-13",
+      "No_Items": 20,
+      "Total_Cost": 15999.0,
+      "revenue": 20798.7,
+      "Profit": 4799.7,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 9",
+      "Product": "Couch",
+      "Region": "NW",
+      "Customer": "Home Town",
+      "Date": "2017-10-20",
+      "No_Items": 20,
+      "Total_Cost": 15999.0,
+      "revenue": 20798.7,
+      "Profit": 4799.7,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 7",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Town",
+      "Date": "2018-05-08",
+      "No_Items": 19,
+      "Total_Cost": 15199.05,
+      "revenue": 19758.76,
+      "Profit": 4559.72,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 12",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2016-12-06",
+      "No_Items": 19,
+      "Total_Cost": 15199.05,
+      "revenue": 19758.76,
+      "Profit": 4559.72,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 8",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2016-12-12",
+      "No_Items": 19,
+      "Total_Cost": 15199.05,
+      "revenue": 19758.76,
+      "Profit": 4559.72,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 10",
+      "Product": "Couch",
+      "Region": "SE",
+      "Customer": "Home Town",
+      "Date": "2018-03-13",
+      "No_Items": 19,
+      "Total_Cost": 15199.05,
+      "revenue": 19758.76,
+      "Profit": 4559.72,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 1",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2017-12-11",
+      "No_Items": 19,
+      "Total_Cost": 15199.05,
+      "revenue": 19758.76,
+      "Profit": 4559.72,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 6",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2016-08-09",
+      "No_Items": 18,
+      "Total_Cost": 14399.1,
+      "revenue": 18718.83,
+      "Profit": 4319.73,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 11",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Town",
+      "Date": "2017-06-27",
+      "No_Items": 18,
+      "Total_Cost": 14399.1,
+      "revenue": 18718.83,
+      "Profit": 4319.73,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 10",
+      "Product": "Couch",
+      "Region": "SE",
+      "Customer": "Home Town",
+      "Date": "2018-05-16",
+      "No_Items": 18,
+      "Total_Cost": 14399.1,
+      "revenue": 18718.83,
+      "Profit": 4319.73,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 11",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Town",
+      "Date": "2016-08-12",
+      "No_Items": 17,
+      "Total_Cost": 13599.15,
+      "revenue": 17678.9,
+      "Profit": 4079.75,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 12",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2017-12-12",
+      "No_Items": 17,
+      "Total_Cost": 13599.15,
+      "revenue": 17678.9,
+      "Profit": 4079.75,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 3",
+      "Product": "Couch",
+      "Region": "NW",
+      "Customer": "Home Town",
+      "Date": "2017-12-12",
+      "No_Items": 16,
+      "Total_Cost": 12799.2,
+      "revenue": 16638.96,
+      "Profit": 3839.76,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 4",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Town",
+      "Date": "2016-10-13",
+      "No_Items": 16,
+      "Total_Cost": 12799.2,
+      "revenue": 16638.96,
+      "Profit": 3839.76,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 12",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2018-02-01",
+      "No_Items": 16,
+      "Total_Cost": 12799.2,
+      "revenue": 16638.96,
+      "Profit": 3839.76,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 7",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Town",
+      "Date": "2017-07-13",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 5",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Rentical",
+      "Date": "2016-12-15",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 1",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Rentical",
+      "Date": "2017-06-29",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 11",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Rentical",
+      "Date": "2017-07-20",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 11",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "PaperFry",
+      "Date": "2018-05-21",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 9",
+      "Product": "Couch",
+      "Region": "NW",
+      "Customer": "PaperFry",
+      "Date": "2017-01-09",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 2",
+      "Product": "Couch",
+      "Region": "SE",
+      "Customer": "PaperFry",
+      "Date": "2018-03-27",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 5",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "FurniChar",
+      "Date": "2018-03-19",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 6",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2016-12-26",
+      "No_Items": 15,
+      "Total_Cost": 11999.25,
+      "revenue": 15599.02,
+      "Profit": 3599.77,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 6",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "PaperFry",
+      "Date": "2016-08-10",
+      "No_Items": 14,
+      "Total_Cost": 11199.3,
+      "revenue": 14559.09,
+      "Profit": 3359.79,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 6",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "Home Town",
+      "Date": "2017-05-14",
+      "No_Items": 14,
+      "Total_Cost": 11199.3,
+      "revenue": 14559.09,
+      "Profit": 3359.79,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 12",
+      "Product": "Couch",
+      "Region": "NE",
+      "Customer": "PaperFry",
+      "Date": "2017-05-15",
+      "No_Items": 14,
+      "Total_Cost": 11199.3,
+      "revenue": 14559.09,
+      "Profit": 3359.79,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 5",
+      "Product": "Couch",
+      "Region": "SW",
+      "Customer": "Home Spaze",
+      "Date": "2017-02-27",
+      "No_Items": 14,
+      "Total_Cost": 11199.3,
+      "revenue": 14559.09,
+      "Profit": 3359.79,
+      "Profit_Margin": 23.08
+    },
+    {
+      "Salesperson": "Salesperson 9",
+      "Product": "Couch",
+      "Region": "NW",
+      "Customer": "Rentical",
+      "Date": "2017-06-07",
+      "No_Items": 14,
+      "Total_Cost": 11199.3,
+      "revenue": 14559.09,
+      "Profit": 3359.79,
+      "Profit_Margin": 23.08
+    }
+  ]
+}
